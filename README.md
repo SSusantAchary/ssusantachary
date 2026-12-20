@@ -1,5 +1,21 @@
 Hi, I'm Susant Achary 👋
 📍 India ↔ Building Globally | 🤖 AI Systems Builder | 🚀 RecSys • GeoAI • Medical AI
+
+I build practical AI systems — from research and experiments to scalable pipelines, production APIs, and developer-facing applications.
+
+## Current Projects
+
+Port AI evolved into MLX-One, my native MLX library for local inference on Apple Silicon.
+
+- ⚡ [MLX-One](https://github.com/SSusantAchary/mlx-one) — A unified Python library and API for running text, vision, audio, and embedding models on Apple Silicon. [Documentation](https://ssusantachary.github.io/mlx-one/)
+- 🔎 [LocalLens](https://github.com/SSusantAchary/LocalLens) — A macOS app that uses MLX-One to search documents, screenshots, recordings, videos, and code by keyword and meaning, entirely on-device.
+- 🧠 Gemma Recipes - Practical Gemma notebooks and workflows for real-world AI use cases.
+- 🎯 Video Point Tracker - Local-first multimodal video point tracking with React, Express, Docker, and support for Ollama, LM Studio, and llama.cpp.
+- 👗 StyleSense - Fashion recommendation system covering real e-commerce personalization scenarios.
+- 🛰️ Machine Learning for Geospatial - GeoAI learning resources, experiments, and spatial machine learning references.
+- 🤗 HuggingFace HandsOn Cookbook - Hands-on Hugging Face examples across text, vision, speech, and multimodal AI.
+- 📚 LLM Resources, Papers, Frameworks & Tools - Curated hub of LLM papers, tools, frameworks, and implementation resources.
+
 Tech Stack
 <table>
   <tr>
@@ -53,17 +69,8 @@ Tech Stack
     <img src="https://img.shields.io/badge/-MLOps-2E7D32?style=flat-square" />
   </td>
   </tr>
-</table>I build practical AI systems — from research and experiments to scalable pipelines, production APIs, and developer-facing applications.
+</table>
 
-Currently building in stealth_mode Port AI — secure, self-hosted, offline-ready AI across Mobile • Edge • Laptop • Raspberry Pi.
-Current Projects
-- 🧠 Gemma Recipes - Practical Gemma notebooks and workflows for real-world AI use cases.
-- 🎯 Video Point Tracker - Local-first multimodal video point tracking with React, Express, Docker, and support for Ollama, LM Studio, and llama.cpp.
-- 👗 StyleSense - Fashion recommendation system covering real e-commerce personalization scenarios.
-- 🛰️ Machine Learning for Geospatial - GeoAI learning resources, experiments, and spatial machine learning references.
-- 🤗 HuggingFace HandsOn Cookbook - Hands-on Hugging Face examples across text, vision, speech, and multimodal AI.
-- ⚡ MLX-One - Native multimodal inference on Apple Silicon with MLX, bringing text, vision, audio, and embeddings into a unified Python library and API.
-- 📚 LLM Resources, Papers, Frameworks & Tools - Curated hub of LLM papers, tools, frameworks, and implementation resources.
 <!-- Mario-style banner (16:9) -->
 <div align="center">
   <img 
@@ -80,20 +87,6 @@ Current Projects
   <img src="https://img.shields.io/badge/Open%20Source-Contributor-black?style=flat" alt="Contributor" />
 </p>- Contributing to Hugging Face ecosystem (docs, tooling, model workflows)
 - Building reproducible AI demos + practical ML systems for developers
-🚧 Building: Port AI (Secure • Self-hosted • Offline)
-<!-- Local AI banner -->
-<div align="center">
-  <img 
-    src="https://github.com/SSusantAchary/Local-AI/blob/main/assets/port_ai.jpeg" 
-    alt="Port AI" 
-    style="width: 100%; max-width: 100%; height: auto; display: inline-block; margin-bottom: 0.5em; margin-top: 0.5em;"
-  />
-</div>Port AI is my ongoing project to run Secure, self-hosted AI across Mobile • Edge • Laptop • Raspberry Pi:
-- 🔒 Secure-by-default: local-first, privacy-first, offline-ready
-- 🧠 LLM Apps: chat, RAG, tool-use/agents, eval harness
-- ⚡ Optimized: quantized models, streaming, caching, lightweight deployments
-- 🧰 Developer-friendly: FastAPI services, Docker profiles, reproducible configs
-Repo updates: architecture, demos, benchmarks, and deployment recipes.
 
 <!-- Tool / platform GIF row -->
 <p align="center">
